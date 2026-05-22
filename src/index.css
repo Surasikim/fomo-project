@@ -1,0 +1,21 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0e0c08;
+  color: #f0e6cc;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+select option {
+  background: #1a1610;
+  color: #f0e6cc;
+}
+
+input[type="range"] {
+  accent-color: #d4b26a;
+}
